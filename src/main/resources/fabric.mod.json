@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "mystupidmod",
+	"version": "${version}",
+	"name": "My Stupid Mod",
+	"description": "The worst Minecraft Mod ever in existence",
+	"authors": [
+		"WhimiCitrus"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/mystupidmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.whimicitrus.mystupidmod.MyStupidMod"
+		],
+		"fabric-datagen": [
+			"net.whimicitrus.mystupidmod.MyStupidModDataGenerator"
+		],
+		"client": [
+			"net.whimicitrus.mystupidmod.MyStupidModClient"
+		]
+	},
+	"mixins": [
+		"mystupidmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
