@@ -12,7 +12,6 @@ public class MyStupidMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-// Comment
 
 	}
 }
